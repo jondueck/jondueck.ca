@@ -24,5 +24,6 @@ redirect_from:
 - [Clementine](https://clementinewinnipeg.com)
 - [Juneberry](https://www.juneberrywpg.ca)
 - [Shirley’s](https://www.welcometoshirleys.com)
+- [Passero](https://www.passerowinnipeg.com)
 - [Oh Doughnuts](https://ohdoughnuts.com)
 - [Gâto](https://www.gâtowpg.com)
