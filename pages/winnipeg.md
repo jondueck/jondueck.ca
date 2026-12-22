@@ -27,3 +27,4 @@ redirect_from:
 - [Passero](https://www.passerowinnipeg.com)
 - [Oh Doughnuts](https://ohdoughnuts.com)
 - [Gâto](https://www.gâtowpg.com)
+- Mesob
