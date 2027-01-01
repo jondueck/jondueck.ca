@@ -87,15 +87,15 @@ I watched [26 movies from this year](https://letterboxd.com/jondueck/list/2026-s
 
 </summary>
 
-## Supporting Actor
 2. Ralph Fiennes, *28 Years Later: The Bone Temple*
 3. Merritt Wever, *Primetime*
-4. John Leguizamo, *The Odyssey*
-5. Ṣọpẹ́ Dìrísù, *My Father’s Shadow*
-6. Samantha Morton, *The Odyssey*
-7. Cho Yeo-jeong, *Possible Love*
-8.  Zendaya, *Dune: Part Three*
-9.  Hidetaka Yoshioka, *Godzilla Minus Zero*
+4. Elliot Page,  *The Odyssey*
+5. John Leguizamo, *The Odyssey*
+6. Ṣọpẹ́ Dìrísù, *My Father’s Shadow*
+7. Samantha Morton, *The Odyssey*
+8. Cho Yeo-jeong, *Possible Love*
+9.  Zendaya, *Dune: Part Three*
+10. Hidetaka Yoshioka, *Godzilla Minus Zero*
 </details>
 
 - **Favourite Child Acting**: Jordyn Curet, *The Drama*
